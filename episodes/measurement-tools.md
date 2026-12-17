@@ -1,19 +1,18 @@
 ---
 title: 'Measurement Tools'
-teaching: 10
-exercises: 2
+teaching: 40
+exercises: 20
 ---
 
 :::::::::::::::::::::::::::::::::::::: questions
 
-- How do you write a lesson using R Markdown and `{sandpaper}`?
+- TODO
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Explain how to use markdown with the new lesson template
-- Demonstrate how to include pieces of code, figures, and nested challenge blocks
+- TODO
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -25,7 +24,7 @@ Calculating your HPC emissions manually can take time and require accurate estim
 
 ::::: instructor
 
-This section assumes learners have access to a HPC with [Green Algorithms 4 HPC](http://www.green-algorithms.org/GA4HPC/) installed and configured.
+This section assumes learners have access to a HPC with [Green Algorithms 4 HPC](http://www.green-algorithms.org/GA4HPC/) installed and configured. Learners without access could be given the option to team up with those with access or to not participate.
 
 :::::
 
@@ -90,49 +89,35 @@ optional arguments:
 
 ### Run Green Algorithms 4 HPC
 
-Run the `myCarbonFootprint.sh` script to calculate your carbon footprint in the last year.
+Run the `myCarbonFootprint.sh` script to calculate your carbon footprint over the last 12 months and answer the following questions:
 
+1. What is the total CO2e for jobs in that time period?
+2. What is the total CO2e wasted on failed jobs?
+3. What is the carbon intensity of your computation in that time period?
+
+If you have not run any jobs during that time period, use an earlier start time. If you have not run any jobs on the HPC at all, find someone who has and ask them to run the script (or ask another learner).
+
+:::: solution
+
+The output of the tool might be different for everyone. Here is some example output:
+
+```output
+# TODO: add example output
+```
+
+Here are the answers for this example output:
+
+1. TODO
+2. TODO
+3. TODO
+
+::::
 :::::
 
-```bash
-nano green-hpc-example.sh
-```
-
-In the text editor, paste the following job script:
-
-```bash
-# TODO: example job script with some resource over-allocation
-```
-
-Submit the job:
-
-```bash
-sbatch green-hpc-example.sh
-```
-
-Once the job is complete, load the Slurm helpers module:
-
-```bash
-module load slurm-helpers
-```
-
-Then, run Green Algorithms 4 HPC. We will specify the job ID of our previous example job to get its statistics in isolation.
-
-```bash
-myCarbonFootprint.sh --filterJobIDs [EXAMPLE_JOB_ID]
-```
-
-You should get the following output:
-
-```text
-TODO: add output
-```
+TODO: The next part will walkthrough running an example job and measuring its carbon footprint. We will discuss the SLURM options which relate to the number of CPUs, GPUs, and memory. Then, we wil run the job and run the calculator on that job only to identify room for improvement. The next challenge will get learners to make the job use resources more efficiently. Ideally the job would use some level of multiprocessing or distribution over compute nodes.
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
-- Use `.md` files for episodes when you want static content
-- Use `.Rmd` files for episodes when you need to generate output
-- Run `sandpaper::check_lesson()` to identify any issues with your lesson
-- Run `sandpaper::build_lesson()` to preview your lesson locally
+- TODO
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
