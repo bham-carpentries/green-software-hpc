@@ -163,6 +163,8 @@ Here are the answers for this example output:
 
 TODO: The next part will walkthrough running an example job and measuring its carbon footprint. We will discuss the SLURM options which relate to the number of CPUs, GPUs, and memory. Then, we wil run the job and run the calculator on that job only to identify room for improvement. The next challenge will get learners to make the job use resources more efficiently. Ideally the job would use some level of multiprocessing or distribution over compute nodes.
 
+NOTE: It could be considered a waste of energy doing the above exercise. Instead some practical guidance on deciding the amount of resources to use could be good, along with a discussion exercise on identifying parts of SLURM config which could be used to reduce environmental impact.
+
 ::::::::::::::::::::::::::::::::::::: keypoints 
 
 - TODO
