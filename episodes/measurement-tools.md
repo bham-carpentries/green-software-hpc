@@ -102,14 +102,61 @@ If you have not run any jobs during that time period, use an earlier start time.
 The output of the tool might be different for everyone. Here is some example output:
 
 ```output
-# TODO: add example output
+        ##################################
+        #                                #
+        #  Carbon footprint on <server>  #
+        #       - user: <username> -     #
+        #   (2025-12-18 / 2026-12-18)    #
+        #                                #
+        ##################################
+
+
+              --------------
+             |   5 kgCO2e   |
+              --------------
+
+    ...This is equivalent to:
+         - 5.1 tree-months
+         - driving 26 km
+         - 0.09 flights between Paris and London
+
+    ...15.5% of the jobs failed, these represent a waste of 2 kgCO2e (2.5 tree-months).
+    ...On average, the jobs request at least 21.0 times the memory needed. By only requesting the memory needed, 1 kgCO2e (1.4 tree-month) could have been saved.
+
+    Energy used: 23.28 kWh
+         - CPUs: 5.94 kWh (25.50%)
+         - GPUs: 7.83 kWh (33.65%)
+         - Memory: 6.30 kWh (27.06%)
+         - Data centre overheads: 3.21 kWh (13.79%)
+    Carbon intensity used for the calculations: 199 gCO2e/kWh
+
+    Summary of usage:
+    - First/last job recorded on that period: 2026-02-11/2026-12-16
+    - Number of jobs: 600 (507 completed)
+    - Core hours used/charged: 4,149.4 (CPU), 19.6 (GPU), 4,169.0 (total).
+    - Total usage time (i.e. when cores were performing computations):
+        - CPU: 37 days 04:24:24.259000 (892 hours)
+        - GPU: 0 days 19:35:01 (20 hours)
+    - Total wallclock time: 10 days 11:45:02
+    - Total memory requested: 46,504 GB
+
+    Limitations to keep in mind:
+         - The workload manager doesn't alway log the exact CPU usage time, and when this information is missing, we assume that all cores are used at 100%.
+         - For now, we assume that for GPU jobs, the GPUs are used at 100% (as the information needed for more accurate measurement is not available)
+         (this may lead to slightly overestimated carbon footprints, although the order of magnitude is likely to be correct)
+         - Conversely, the wasted energy due to memory overallocation may be largely underestimated, as the information needed is not always logged.
+
+    Any bugs, questions, suggestions? Post on GitHub (GreenAlgorithms/GreenAlgorithms4HPC) or email LL582@medschl.cam.ac.uk
+    --------------------------------------------------------------------------------
+    Calculated using the Green Algorithms framework: www.green-algorithms.org
+    Please cite https://onlinelibrary.wiley.com/doi/10.1002/advs.202100707
 ```
 
 Here are the answers for this example output:
 
-1. TODO
-2. TODO
-3. TODO
+1. 5 kgCO2e
+2. 2 kgCO2e
+3. 199 gCO2e/kWh
 
 ::::
 :::::
